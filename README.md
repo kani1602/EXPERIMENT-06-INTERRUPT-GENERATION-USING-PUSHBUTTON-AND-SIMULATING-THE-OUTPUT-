@@ -328,5 +328,3 @@ void assert_failed(uint8_t *file, uint32_t line)
 ## Result :
 Interfacing a push button and interrupt genrateion is simulated using proteus 
  
-## Result :
-Interfacing a push button and interrupt genrateion is simulated using proteus 
